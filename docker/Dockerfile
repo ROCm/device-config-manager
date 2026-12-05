@@ -11,10 +11,10 @@ LABEL name="device-config-manager" \
     description="Device Config Manager (DCM) manages AMD device configurations, users provide the necessary GPU configurations through a Kubernetes config-map, which is then associated with the DCM daemonset to ensure proper application and management of these configurations across the cluster."
 
 # unused for now revisit
-ARG ROCM_VERSION=10.3.0rc0
+ARG ROCM_VERSION=10.3.0
 # amdsmi source commit embedded in the ROCm tarball (amdsmi_cli/_version.py).
 ARG ROCM_COMMIT=
-ARG AMDGPU_VERSION=10.3.0rc0
+ARG AMDGPU_VERSION=10.3.0
 LABEL ROCM_VERSION="${ROCM_VERSION}" \
     ROCM_COMMIT="${ROCM_COMMIT}"
 # S3 therock nightly tarball (optional). Set ROCM_TARBALL_URL to install ROCm
