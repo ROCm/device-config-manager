@@ -1,5 +1,9 @@
 # Release Notes
 
+## v1.5.6
+
+- **Bug Fixes and Stability Improvements**
+
 ## v1.5.5
 
 - **Bug Fixes and Stability Improvements**
